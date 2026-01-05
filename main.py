@@ -15,7 +15,7 @@ def scrape_web_page(url: str) -> str:
     """
     jina_url = f"https://r.jina.ai/{url}"
     try:
-        response = requests.get(jina_url, timeout=10)
+        response = requests.get(jina_url, timeout=30)
         response.raise_for_status()
         return response.text
     except requests.exceptions.RequestException as e:
